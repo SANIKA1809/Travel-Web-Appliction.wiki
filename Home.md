@@ -1,7 +1,8 @@
-## Project Overview
-The Travel App project aims to address the common problem faced by travelers when planning their trips: the time-consuming and overwhelming task of creating a customized travel itinerary within a specific budget and for a particular group size and duration. Our solution is a user-friendly mobile application that takes input from users about their budget, the number of people traveling, and the duration of their stay. It then generates a comprehensive travel plan that includes hotel recommendations, must-visit tourist attractions, dining options, and climate information, among other details.
+# Solution Overview
+Our proposed solution is a travel planning web application that allows users to suggest four travel destinations and create custom itineraries for their trips. The application will be accessible to various types of users, including tourists, travelers, and adventure enthusiasts.
 
-## Roles
+
+# Roles
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
@@ -17,7 +18,7 @@ The roles vary for each type of product and, for small project teams, folks will
 - Risk Management: Sanika More
 - Requirements Engineer: Jeetesh Pavan
 
-## Communications Plan
+# Communications Plan
 Conduct a meeting on Thursday to discuss the project plan assigned work. Conduct the next meeting to track the progress and debug any errors faced.
 
 ### Working team meetings
@@ -26,51 +27,47 @@ These meetings form the core of the team’s collaboration and can be used for b
 Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
 
 
-## Timeline and Milestones
+# Timeline and Milestones
 
-Week 1: Project Kick-off and Requirements Gathering
+#Technology Stack
 
-    Gather project team and assign roles.
-    Define the project scope and objectives.
-    Set up project management tools and communication channels.
-    Compile a list of essential features and functionalities for the app.
+Our technology stack encompasses various tools, languages, frameworks, and infrastructure components:
+Frontend:
+HTML, CSS, and JavaScript for building the user interface.
+Backend:
+Python with Flask as the web framework for handling HTTP requests.
+PostgreSQL as the relational database management system for data storage.
+SQLAlchemy for database interactions.
+Infrastructure:
+Virtual Private Server (VPS) hosting, preferably on AWS or Heroku.
+Third-party Integrations:
+Google Maps API for geolocation services.
 
-Week 2: Design and Prototyping
+# Solution Design![](https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-593%2C59%2C3276%2C1437%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce)
 
-    Develop wireframes and prototypes of the app's user interface.
-    
+#Non-functional Requirements
 
-Week 3: Backend Development
+Our solution must meet several non-functional requirements to ensure a robust and user-friendly travel planning experience:
+Accessibility: The application must adhere to web accessibility standards.
+Capacity and Scalability: The architecture should be designed to handle increased user traffic, and it should be easily scalable as the user base grows.
+Availability: Aim for high availability, minimizing downtime for maintenance or unexpected failures.
+Performance: Ensure responsive and fast user interactions, especially when loading itineraries and suggestions.
+Usability: The user interface should be intuitive and user-friendly, with an emphasis on a smooth user experience.
+Testability: Implement automated testing mechanisms to ensure the reliability and correctness of the application.
 
-    Build the backend infrastructure for data storage and retrieval.
+#Assumptions
+We assume that the selected cloud provider for hosting the VPS offers adequate scalability for our initial user base.
+The initial release of the application will focus on core features, with plans for future enhancements and additional non-functional requirements in subsequent iterations.
 
-Week 4-5: Frontend Development
 
-    Develop the front end of the mobile app for Android and iOS.
-    Integrate user interface with the backend services.
-    
 
-Week 6: Testing and Optimization
 
-    Conduct extensive testing, including usability testing, and performance testing.
-    Optimize app performance and resolve any critical issues.
+# Risks
 
-Week 7-8: Final Presentation
-
-    Prepare a comprehensive presentation showcasing the app's features and capabilities.
-    Summarize the project's journey, highlighting achievements and challenges.
-    Demonstrate the fully functional travel app.
-
-## Risks
-
-    Technical Challenges: There may be unforeseen technical complexities in implementing algorithms for travel plan generation or integrating with external APIs for weather and restaurant data. To mitigate this, the team will maintain open communication, conduct regular code reviews, and allocate extra time for troubleshooting.
+    Technical Challenges: There may be unforeseen technical complexities in implementing algorithms for travel plan generation or integrating with external APIs. To mitigate this, the team will maintain open communication, conduct regular code reviews, and allocate extra time for troubleshooting.
 
 
   
-## Assumptions 
 
-    Users will have access to smartphones with internet connectivity.
-    The team will have access to the necessary development tools and software platforms.
-    Users will provide accurate input regarding their budget, group size, and travel duration.
 
 
