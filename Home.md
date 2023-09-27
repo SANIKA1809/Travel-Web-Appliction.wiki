@@ -31,7 +31,7 @@ Whether you have your working meetings during class time or not, each team shoul
 
 # Timeline and Milestones
 
-#Technology Stack
+# Technology Stack
 
 Our technology stack encompasses various tools, languages, frameworks, and infrastructure components:
 Frontend:
@@ -47,7 +47,7 @@ Google Maps API for geolocation services.
 
 # Solution Design![](https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-593%2C59%2C3276%2C1437%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce)
 
-#Non-functional Requirements
+# Non-functional Requirements
 
 Our solution must meet several non-functional requirements to ensure a robust and user-friendly travel planning experience:
 Accessibility: The application must adhere to web accessibility standards.
@@ -57,7 +57,7 @@ Performance: Ensure responsive and fast user interactions, especially when loadi
 Usability: The user interface should be intuitive and user-friendly, with an emphasis on a smooth user experience.
 Testability: Implement automated testing mechanisms to ensure the reliability and correctness of the application.
 
-#Assumptions
+# Assumptions
 We assume that the selected cloud provider for hosting the VPS offers adequate scalability for our initial user base.
 The initial release of the application will focus on core features, with plans for future enhancements and additional non-functional requirements in subsequent iterations.
 
