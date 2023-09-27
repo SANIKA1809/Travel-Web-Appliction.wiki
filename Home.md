@@ -1,3 +1,5 @@
+
+<img width="348" alt="Screenshot 2023-09-26 203110" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
 # Solution Overview
 Our proposed solution is a travel planning web application that allows users to suggest four travel destinations and create custom itineraries for their trips. The application will be accessible to various types of users, including tourists, travelers, and adventure enthusiasts.
 
