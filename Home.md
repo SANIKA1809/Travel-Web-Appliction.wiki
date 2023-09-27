@@ -1,5 +1,5 @@
 
-<img width="348" alt="Screenshot 2023-09-26 203110" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
+
 # Solution Overview
 Our proposed solution is a travel planning web application that allows users to suggest four travel destinations and create custom itineraries for their trips. The application will be accessible to various types of users, including tourists, travelers, and adventure enthusiasts.
 
@@ -46,6 +46,8 @@ Third-party Integrations:
 Google Maps API for geolocation services.
 
 # Solution Design![](https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-593%2C59%2C3276%2C1437%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce)
+
+<img width="348" alt="Screenshot 2023-09-26 203110" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
 
 # Non-functional Requirements
 
