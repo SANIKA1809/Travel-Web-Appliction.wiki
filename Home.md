@@ -1,4 +1,4 @@
-
+![](https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-230%2C292%2C2442%2C1071%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce)
 
 # Solution Overview
 Our proposed solution is a travel planning web application that allows users to suggest four travel destinations and create custom itineraries for their trips. The application will be accessible to various types of users, including tourists, travelers, and adventure enthusiasts.
