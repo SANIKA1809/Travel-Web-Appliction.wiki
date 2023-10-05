@@ -5,7 +5,7 @@ Our proposed solution is a travel planning web application that allows users to 
 
 
 # Roles
-
+![](C:\Users\Sanika More\Pictures\Screenshots\CONTEXT.png)
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
 
