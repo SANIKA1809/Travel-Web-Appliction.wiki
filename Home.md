@@ -47,7 +47,7 @@ Google Maps API for geolocation services.
 
 # Solution Design![]
 
-<img width="348" alt="Screenshot 2023-09-26 203110" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
+<img width="348" alt="CONTEXT" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
 
 # Non-functional Requirements
 
