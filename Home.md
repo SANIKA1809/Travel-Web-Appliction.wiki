@@ -45,9 +45,8 @@ Virtual Private Server (VPS) hosting, preferably on AWS or Heroku.
 Third-party Integrations:
 Google Maps API for geolocation services.
 
-# Solution Design![]
-https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-230%2C292%2C2442%2C1071%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce
-<img width="348" alt="CONTEXT" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
+# Solution Design
+
 ## CONTEXT DIAGRAM
 ![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/39b6bb00-40c3-4985-a627-f20b78799d62)
 ## CONTAINER DIAGRAM
