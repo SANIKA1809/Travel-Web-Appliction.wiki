@@ -48,6 +48,16 @@ Google Maps API for geolocation services.
 # Solution Design![]
 https://lucid.app/lucidchart/695a004e-cde9-49aa-a7e5-65c7b5c4b392/edit?viewport_loc=-230%2C292%2C2442%2C1071%2CmEByixjH8rHl&invitationId=inv_a7c1b477-c50b-4ee8-b9e2-fe2f8ad054ce
 <img width="348" alt="CONTEXT" src="https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/1c5d83cf-82f3-43d7-88fc-5c9daac675b1">
+## CONTEXT DIAGRAM
+![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/39b6bb00-40c3-4985-a627-f20b78799d62)
+## CONTAINER DIAGRAM
+![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/75743a52-05e0-4826-bac9-117f03e65533)
+## COMPONENT DIAGRAM
+![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/50bc9b92-bdd4-498d-9545-301a74505780)
+## CODE DIAGRAM
+![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/af7eda23-ef13-4642-92d1-711f9e78ba3c)
+
+
 
 # Non-functional Requirements
 
@@ -71,11 +81,10 @@ The initial release of the application will focus on core features, with plans f
     Technical Challenges: There may be unforeseen technical complexities in implementing algorithms for travel plan generation or integrating with external APIs. To mitigate this, the team will maintain open communication, conduct regular code reviews, and allocate extra time for troubleshooting.
 
 # User Stories 
-1) As a User, I should be able to review the destination.
-2) As a user, I should be able to book a tour.
-3) As a user, I should be able to create my ow itinerary.
-4) As a user, I should be able to gain information of the destination.![](https://app.diagrams.net/#G1yUYtHxCum_1OzoHlstxUN2z07R6TtlTU)
-  
+ 1) As a User, I should be able to review the destination.
+ 2) As a user, I should be able to book a tour.
+ 3) As a user, I should be able to create my own itinerary.
+ 4) As a user, I should be able to gain information about the destination.
 
 
 
