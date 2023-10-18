@@ -18,62 +18,51 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-| Implementation of CI/CD pipeline Frontend | ✅ | 100%  | 
-| Implementation of CI/CD pipeline Backend | ✅ | 100% | 
-| Sign Up / Sign In | ✅ | 100% | 
-| Edit/delete a item or set as used | ✅ | 100% | 
-| notify the user when an item is about to expire | ✅ | 100% | 
-| Scan barcode  | ✅ | 100% | 
-| Add expired item to a list | ✅ | 100% | 
-| Estimate the expiration date based on the product category type | ✅ | 100% | 
-| ... | ✅ | 100% | 
+| The project development has started, and the team has decided on the main features. We are working Uses Interface. 
  
  
 ## Current Project Status Summary:   GREEN / AMBER / RED 
  
-The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test. 
+The project development has started, and the team has decided on the main features. We are working Uses Interface. 
  
 ## Team Status Summary: 
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application. 
+Each team member is working on the user interface of the assigned webpage.
  
 ## Team Goals for the upcoming week:  
-- Integration of expense report feature on the front end. 
-- Writing unit tests. 
+- Move ahead with the front end and start working on the back end.
+- Integrate backend with frontend
  
  
 ## Individual Team Member Status: 
  
-* Alice: Working on the expense report feature. Writing unit testing. 
-     
-  Next week: Deploy the expense report and write automated testing. 
- 
-* Bob: Bug solving and writing unit test. 
- 
-  Next week: Continue Writing unit tests and Bug fixing. 
- 
-* Carlos: Worked on the Enhancing the product detail gathering. 
- 
-  Next week:  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging. 
- 
-* Divyesh: Manually testing the application. 
- 
-  Next week: Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the  
-                 application. 
- 
-* Emol: Created project status reports. Conducted Status meetings with the team and ran the manual test on the  
-              features developed. 
- 
-  Next week: Trail of usability testing of the system. Updating final report. 
+Sanika More: Main webpage.
+
+Next week: Create your own itinerary webpage.
+
+Vanshika: Destination 1 webpage.
+
+Next week: Destination 1 booking webpage.
+
+Varun:
+
+Next week:
+
+Jeetesh:
+
+Next week:
+
+Dhruvan:
+
+Next week: 
  
 ## Past week team activities: 
  
 Description of activities in the past week and who was involved 
  
-* Working group meeting (ALL) 04/15/2022 
-* Pair programming & debugging (Bob & Carlos) 04/17/2022 
+* Discussing project requirements and UI
  
 ## Team Project Decisions: 
-* No changes since last week 
+* Added new functionality of tour booking
  
 ## Other Comments: 
 No other comments
