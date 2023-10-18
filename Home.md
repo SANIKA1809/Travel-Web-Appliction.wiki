@@ -49,10 +49,3 @@ The initial release of the application will focus on core features, with plans f
 
     Technical Challenges: There may be unforeseen technical complexities in implementing algorithms for travel plan generation or integrating with external APIs. To mitigate this, the team will maintain open communication, conduct regular code reviews, and allocate extra time for troubleshooting.
 
-# User Stories 
- 1) As a User, I should be able to review the destination.
- 2) As a user, I should be able to book a tour.
- 3) As a user, I should be able to create my own itinerary.
- 4) As a user, I should be able to gain information about the destination.
-
-
