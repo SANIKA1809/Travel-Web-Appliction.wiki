@@ -32,19 +32,19 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-*Sanika More: Main webpage.
+* Sanika More: Main webpage.
 
 Next week: Create your own itinerary webpage.
 
-*Vanshika: Destination 1 webpage.
+* Vanshika: Destination 1 webpage.
 
 Next week: Destination 1 booking webpage.
 
-*Varun:
+* Varun:
 
 Next week:
 
-*Jeetesh:
+* Jeetesh:
 
 Next week:
 
