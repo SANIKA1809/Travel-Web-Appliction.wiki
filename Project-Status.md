@@ -48,7 +48,7 @@ Next week:
 
 Next week:
 
-*Dhruvan:
+* Dhruvan:
 
 Next week: 
  
