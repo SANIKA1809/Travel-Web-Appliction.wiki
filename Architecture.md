@@ -1,4 +1,3 @@
-# Timeline and Milestones
 
 # Technology Stack
 
