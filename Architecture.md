@@ -15,7 +15,7 @@ Google Maps API for geolocation services.
 
 # Solution Design
 
-## CONTEXT DIAGRAM
+## Context Diagram
 ![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/39b6bb00-40c3-4985-a627-f20b78799d62)
 ## CONTAINER DIAGRAM
 ![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/75743a52-05e0-4826-bac9-117f03e65533)
