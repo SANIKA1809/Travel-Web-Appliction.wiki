@@ -2,9 +2,9 @@
 ## [MID of Sprint 1](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
 ## [Date: 2023-10-04 - 2023-10-11](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#date--2023-10-04---2023-10-11)
 ## [Major Project Feature Summary:](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#major-project-feature-summary)
-# Project {NAME-OF-PROJECT} Status Update 
-## {MID} or {END} of Sprint X 
-## Date:  2022-MM-DD - 2022-MM-DD 
+# Project {Travel Web Application Status Update} Status Update 
+## [MID of Sprint 1](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
+## Date:  2022-10-17 - 2022-10-17 
 ## Major Project Feature Summary: 
  
 | Status | Symbol |  
