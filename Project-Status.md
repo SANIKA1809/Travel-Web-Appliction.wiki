@@ -1,5 +1,5 @@
 
-# Project {Travel Web Application Status Update} Status Update 
+# Project Travel Web Application Status Update Status Update 
 ## [MID of Sprint 1](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
 ## Date:  2022-10-17 - 2022-10-17 
 ## Major Project Feature Summary: 
