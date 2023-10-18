@@ -25,4 +25,12 @@ Google Maps API for geolocation services.
 ## CODE DIAGRAM
 ![image](https://github.com/SANIKA1809/Travel-Web-Appliction/assets/101226043/af7eda23-ef13-4642-92d1-711f9e78ba3c)
 
+# User Stories 
+ 1) As a User, I should be able to review the destination.
+ 2) As a user, I should be able to book a tour.
+ 3) As a user, I should be able to create my own itinerary.
+ 4) As a user, I should be able to gain information about the destination.
+
+
+
 
