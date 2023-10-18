@@ -28,22 +28,10 @@ These meetings form the core of the team’s collaboration and can be used for b
 
 Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
 
-# Non-functional Requirements
-
-Our solution must meet several non-functional requirements to ensure a robust and user-friendly travel planning experience:
-Accessibility: The application must adhere to web accessibility standards.
-Capacity and Scalability: The architecture should be designed to handle increased user traffic, and it should be easily scalable as the user base grows.
-Availability: Aim for high availability, minimizing downtime for maintenance or unexpected failures.
-Performance: Ensure responsive and fast user interactions, especially when loading itineraries and suggestions.
-Usability: The user interface should be intuitive and user-friendly, with an emphasis on a smooth user experience.
-Testability: Implement automated testing mechanisms to ensure the reliability and correctness of the application.
 
 # Assumptions
 We assume that the selected cloud provider for hosting the VPS offers adequate scalability for our initial user base.
 The initial release of the application will focus on core features, with plans for future enhancements and additional non-functional requirements in subsequent iterations.
-
-
-
 
 # Risks
 
