@@ -32,7 +32,7 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Main webpage.
+* Sanika More: Main webpage and Understanding of Django REST framework
 
 Next week: Create your own itinerary webpage.
 
