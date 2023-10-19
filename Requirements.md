@@ -1,9 +1,11 @@
 **Functional Requirements:**
 
-1. User Registration and Authentication
+1. User Registration 
 2. Destination Suggestion
 3. Itinerary Creation
-5. User Reviews and Ratings
+4. User Reviews and Ratings
+5. Book a tour
+
 
 **Non-Functional Requirements:**
 
@@ -20,6 +22,7 @@ Testability: Implement automated testing mechanisms to ensure the reliability an
 2. Database
 3. API Integration
 4. Hosting and Deployment
+
 
 
 
