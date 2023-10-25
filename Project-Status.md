@@ -1,7 +1,7 @@
 
 #  Travel Web Application Status Update 
-## [END of Sprint 1](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
-## Date:  2022-10-17 - 2022-10-17 
+## [MID of Sprint 2](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
+## Date:  2023-10-17 - 2023-10-24 
 ## Major Project Feature Summary: 
  
 | Status | Symbol |  
@@ -32,9 +32,9 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Main webpage and Understanding of Django REST framework
+* Sanika More: Done with the itinerary part
 
-Next week: Create your own itinerary webpage.
+Next week: Make UI for Itinerary and start with review part
 
 * Vanshika: Destination 1 webpage.
 
