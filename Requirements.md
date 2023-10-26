@@ -1,10 +1,11 @@
 **Functional Requirements:**
 
-1. User Registration 
-2. Destination Suggestion
-3. Itinerary Creation
-4. User Reviews and Ratings
-5. Book a tour
+1. Destination Suggestion: The user is able to choose the destination they want to visit from the offered destination and gain information like hotels, restaurants, and things to do.
+2. User Reviews and Ratings: The user is able to write a review regarding this destination and their experience.
+3. User Registration: The user can register for a tour on the destination page by entering their email ID.
+4. Itinerary Creation: User can create their own itinerary on a separate webpage and edit it. 
+5. Book a tour: The user will receive an email with their tour details after registering with an email ID and confirming their booking via email.
+
 
 
 **Non-Functional Requirements:**
