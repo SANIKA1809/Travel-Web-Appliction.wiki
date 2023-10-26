@@ -32,13 +32,13 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Done with the itinerary part
+* Sanika More: Working with the Django REST Framework.
 
-Next week: Make UI for Itinerary and start with review part
+Next week: Make UI for the Itinerary and start with the review part
 
-* Vanshika: Destination 1 webpage.
+* Vanshika: Work with the SQL part of the itinerary.
 
-Next week: Destination 1 booking webpage.
+Next week: Work with the SQL part of review.
 
 * Varun:
 
