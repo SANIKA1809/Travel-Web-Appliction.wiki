@@ -1,7 +1,7 @@
 
 #  Travel Web Application Status Update 
-## [END of Sprint 2](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
-## Date:  2023-10-24 - 2023-10-31 
+## [MID of Sprint 3](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
+## Date:  2023-10-31 - 2023-11-7 
 ## Major Project Feature Summary: 
  
 | Status | Symbol |  
@@ -32,7 +32,7 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Working on Email System.
+* Sanika More: Working on GOOGLE MAPS API.
 
 Next week: Working on itinerary.
 
