@@ -1,8 +1,15 @@
 
 #  Travel Web Application Status Update 
-## [MID of Sprint 3](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
-## Date:  2023-10-31 - 2023-11-7 
+## [END of Sprint 3](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
+## Date:  2023-11-7 - 2023-11-14 
 ## Major Project Feature Summary: 
+
+    Destination Suggestion: The user is able to choose the destination they want to visit from the offered destination and gain information like hotels, restaurants, and things to do.
+    User Reviews and Ratings: The user is able to write a review regarding this destination and their experience.
+    User Registration: The user can register for a tour on the destination page by entering their email ID.
+    Itinerary Creation: User can create their own itinerary on a separate webpage and edit it.
+    Book a tour: The user will receive an email with their tour details after registering with an email ID and confirming their booking via email.
+
  
 | Status | Symbol |  
 |:--|:--| 
@@ -34,7 +41,7 @@ Each team member is working on the user interface of the assigned webpage.
  
 * Sanika More: Working on GOOGLE MAPS API.
 
-Next week: Working on itinerary.
+Next week: Working on itinerary and hosting.
 
 * Vanshika: Work on UI.
 
