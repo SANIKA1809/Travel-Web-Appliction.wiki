@@ -8,7 +8,7 @@
     User Reviews and Ratings: The user is able to write a review regarding this destination and their experience.
     User Registration: The user can register for a tour on the destination page by entering their email ID.
     Itinerary Creation: User can create their own itinerary on a separate webpage and edit it.
-    Book a tour: The user will receive an email with their tour details after registering with an email ID and confirming their booking via email.
+    Book a tour/ Inquiry: The Admin will receive an email with their tour details after registering with an email ID and confirming their booking via email.
 
  
 | Status | Symbol |  
@@ -22,15 +22,21 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-| Iternerary | ⛔️ | 20%
- 
+|  Itinerary Creation | ⛔️ | 
+| Destination Suggestion | ✅ | 
+| User Reviews and Ratings | 🔶 | 
+| Book a tour/ Inquiry | ✅ | 
+| User Registration |🔶| 
+| Google Maps |✅| 
  
 ## Current Project Status Summary:   GREEN / AMBER / RED 
  
-The project development has started, and the team has decided on the main features. We are working Uses Interface. 
+Destination Suggestion: The user is able to choose the destination they want to visit from the offered destination and gain information like hotels, restaurants, and things to do.
+Book a tour/ Inquiry: The Admin will receive an email with their tour details after registering with an email ID and confirming their booking via email.
+
  
 ## Team Status Summary: 
-Each team member is working on the user interface of the assigned webpage.
+Everyone is working on the assigned task.
  
 ## Team Goals for the upcoming week:  
 - Move ahead with the front end and start working on the back end.
@@ -39,34 +45,34 @@ Each team member is working on the user interface of the assigned webpage.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Working on GOOGLE MAPS API.
+* Sanika More: Working on User Registration and GitHub.
 
 Next week: Working on itinerary and hosting.
 
-* Vanshika: Work on UI.
+* Vanshika: Work on the front end for review.
 
-Next week: Work with the SQL part of review.
+Next week: Work on the back end for review.
 
-* Varun: Work on UI
+* Varun: Work on Google Maps API for tour
 
-Next week:
+Next week: Understanding Django for creating itineraries.
 
-* Jeetesh: Work on UI
+* Jeetesh: Work on Google Maps API for tour
 
-Next week:
+Next week: Understanding Django for Creating an itinerary
 
-* Dhruvan: Work on UI
+* Dhruvan: Work on Google Maps API for tour
 
-Next week: 
+Next week: Understanding Django for Creating an itinerary
  
 ## Past week team activities: 
  
-Description of activities in the past week and who was involved 
+Sanika and Vanshika discussed scalability
  
 * Redoing UI
  
 ## Team Project Decisions: 
-* Added new functionality of tour booking
+* Added new functionality for tour booking
  
 ## Other Comments: 
 No other comments
