@@ -49,7 +49,7 @@ Everyone is working on the assigned task.
 
 Next week: Working on itinerary and hosting.
 
-* Vanshika: Work on the front end for review.
+* Vanshika: Completed on the front end for review.
 
 Next week: Work on the back end for review.
 
