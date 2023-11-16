@@ -22,12 +22,12 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-|  Itinerary Creation | ⛔️ | 
-| Destination Suggestion | ✅ | 
-| User Reviews and Ratings | 🔶 | 
-| Book a tour/ Inquiry | ✅ | 
-| User Registration |🔶| 
-| Google Maps |✅| 
+|  Itinerary Creation | ⛔️ | 10%
+| Destination Suggestion | ✅ | 100%
+| User Reviews and Ratings | 🔶 |30% 
+| Book a tour/ Inquiry | ✅ | 100%
+| User Registration |🔶| 30%
+| Google Maps |✅| 100%
  
 ## Current Project Status Summary:   GREEN / AMBER / RED 
  
