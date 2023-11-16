@@ -67,9 +67,9 @@ Next week: Understanding Django for Creating an itinerary
  
 ## Past week team activities: 
  
-Sanika and Vanshika discussed scalability
+* Sanika and Vanshika discussed scalability
  
-* Redoing UI
+
  
 ## Team Project Decisions: 
 * Added new functionality for tour booking
