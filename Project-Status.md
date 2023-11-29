@@ -22,7 +22,7 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-|  Itinerary Creation | ⛔️ | 10%
+|  Itinerary Creation | ⛔️ | 90%
 | Destination Suggestion | ✅ | 100%
 | User Reviews and Ratings | 🔶 |30% 
 | Book a tour/ Inquiry | ✅ | 100%
@@ -45,19 +45,19 @@ Everyone is working on the assigned task.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Working on User Registration and GitHub.
+* Sanika More: Working on the itinerary.
 
-Next week: Working on itinerary and hosting.
+Next week: complete itinerary.
 
 * Vanshika: Completed on the front end for review.
 
 Next week: Work on the back end for review.
 
-* Varun: Work on Google Maps API for tour
+* Varun: Work on website hosting.
 
 Next week: Understanding Django for creating itineraries.
 
-* Jeetesh: Work on Google Maps API for tour
+* Jeetesh: Work on website hosting.
 
 Next week: Understanding Django for Creating an itinerary
 
@@ -67,7 +67,7 @@ Next week: Understanding Django for Creating an itinerary
  
 ## Past week team activities: 
  
-* Sanika and Vanshika discussed scalability
+* We discussed using AWS or Heroku for hosting.
  
 
  
