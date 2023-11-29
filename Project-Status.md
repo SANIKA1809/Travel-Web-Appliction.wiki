@@ -1,7 +1,7 @@
 
 #  Travel Web Application Status Update 
-## [END of Sprint 3](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
-## Date:  2023-11-7 - 2023-11-14 
+## [START of Sprint 4](https://github.com/SANIKA1809/Travel-Web-Appliction/wiki#mid-of-sprint-1)
+## Date:  2023-11-14 - 2023-11-28 
 ## Major Project Feature Summary: 
 
     Destination Suggestion: The user is able to choose the destination they want to visit from the offered destination and gain information like hotels, restaurants, and things to do.
