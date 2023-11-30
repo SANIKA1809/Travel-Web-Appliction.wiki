@@ -22,9 +22,9 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-|  Itinerary Creation | ⛔️ | 90%
+|  Itinerary Creation | ⛔️ | 100%
 | Destination Suggestion | ✅ | 100%
-| User Reviews and Ratings | 🔶 |30% 
+| User Reviews and Ratings | 🔶 |100% 
 | Book a tour/ Inquiry | ✅ | 100%
 | User Registration |🔶| 30%
 | Google Maps |✅| 100%
@@ -45,7 +45,7 @@ Everyone is working on the assigned task.
  
 ## Individual Team Member Status: 
  
-* Sanika More: Working on the itinerary.
+* Sanika More: Working on the itinerary and review.
 
 Next week: complete itinerary.
 
