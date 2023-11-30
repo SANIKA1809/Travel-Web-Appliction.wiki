@@ -22,9 +22,9 @@ Major Project Feature % completed to date
  
 | Feature | Status | Completion Percentage | 
 |:--|:--|:-- | 
-|  Itinerary Creation | ⛔️ | 100%
+|  Itinerary Creation |  ✅ | 100%
 | Destination Suggestion | ✅ | 100%
-| User Reviews and Ratings | 🔶 |100% 
+| User Reviews and Ratings |  ✅ |100% 
 | Book a tour/ Inquiry | ✅ | 100%
 | User Registration |🔶| 30%
 | Google Maps |✅| 100%
