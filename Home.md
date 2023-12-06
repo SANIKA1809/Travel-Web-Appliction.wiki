@@ -12,13 +12,13 @@ The roles vary for each type of product and, for small project teams, folks will
 - Project Lead: Sanika More
 - Project Manager: Sanika More
 - Development Lead: Vanshika Chopra
-- Architect: Sai Reddy
+- Architect: Sai Reddy ,Dhruvan
 - Developers: Jeetesh Pavan, Vanshika Chopra, Sanika More
 - DevOps lead: Vanshika Chopra
-- Test Lead: Sai Reddy
+- Test Lead: Sai Reddy ,Dhruvan
 - UX Designer: Vanshika Chopra, Sanika More
 - Risk Management: Sanika More
-- Requirements Engineer: Jeetesh Pavan
+- Requirements Engineer: Jeetesh Pavan , Dhruvan
 
 # Communications Plan
 Conduct a meeting on Thursday to discuss the project plan assigned work. Conduct the next meeting to track the progress and debug any errors faced.
